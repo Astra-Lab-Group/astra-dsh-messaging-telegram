@@ -82,10 +82,10 @@ export class TelegramAdapter implements PlatformAdapter {
    * One poll round. `offset` is the next update id to accept; the caller's
    * cursor supplies it, so a restart resumes exactly where it stopped.
    */
-  async pollAfter(offset: number | undefined, signal?: AbortSignal): Promise<InboundMessage[]> {
+  async pollAfter(offset: number | string | undefined, signal?: AbortSignal): Promise<InboundMessage[]> {
     if (signal?.aborted === true) return []
     const body: Record<string, unknown> = { timeout: this.#pollTimeout, allowed_updates: ['message'] }
-    if (offset !== undefined) body.offset = offset
+    if (offset !== undefined) body.offset = Number(offset)
     const payload = await this.#call<TelegramUpdate[]>('getUpdates', body)
     const updates = payload.result ?? []
     const messages: InboundMessage[] = []

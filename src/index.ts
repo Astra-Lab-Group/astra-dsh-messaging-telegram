@@ -25,14 +25,14 @@ export async function runTelegramLoop(
   options: TelegramLoopOptions,
 ): Promise<void> {
   const idleMs = options.idleMs ?? 0
-  let offset: number | undefined
+  let offset: number | string | undefined
   while (options.signal?.aborted !== true) {
     try {
       const last = await options.cursor.get('__telegram_offset__')
       const messages = await adapter.pollAfter(last, options.signal)
       const next = messages.at(-1)
       if (next !== undefined) {
-        offset = next.updateId + 1
+        offset = Number(next.updateId) + 1
         await options.cursor.set('__telegram_offset__', offset)
       }
       const report = await dispatchOnce({
