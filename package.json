@@ -1,5 +1,5 @@
 {
-  "name": "astra-dsh-messaging-telegram",
+  "name": "@astra-lab-group/astra-dsh-messaging-telegram",
   "version": "0.1.0",
   "type": "module",
   "main": "lib/index.js",
@@ -12,7 +12,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "astra-dsh-messaging-core": "file:../astra-dsh-messaging-core"
+    "@astra-lab-group/astra-dsh-messaging-core": "^0.2.2-rc.3"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
@@ -28,5 +28,8 @@
       "types": "./lib/plugin.d.ts",
       "default": "./lib/plugin.js"
     }
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

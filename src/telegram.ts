@@ -7,8 +7,8 @@
  * session and interprets no message content.
  */
 
-import type { InboundMessage, PlatformAdapter } from 'astra-dsh-messaging-core'
-import { retryDelayMs } from 'astra-dsh-messaging-core'
+import type { InboundMessage, PlatformAdapter } from '@astra-lab-group/astra-dsh-messaging-core'
+import { retryDelayMs } from '@astra-lab-group/astra-dsh-messaging-core'
 
 export interface TelegramOptions {
   /** Bot token from BotFather. Never logged. */

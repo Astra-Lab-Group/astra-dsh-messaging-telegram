@@ -1,8 +1,8 @@
 export { TelegramAdapter, TelegramRateLimited } from './telegram.js'
 export type { TelegramOptions } from './telegram.js'
 
-import type { Allowlist, ConversationQueue, CursorStore, HostPort } from 'astra-dsh-messaging-core'
-import { dispatchOnce } from 'astra-dsh-messaging-core'
+import type { Allowlist, ConversationQueue, CursorStore, HostPort } from '@astra-lab-group/astra-dsh-messaging-core'
+import { dispatchOnce } from '@astra-lab-group/astra-dsh-messaging-core'
 import type { TelegramAdapter } from './telegram.js'
 
 export interface TelegramLoopOptions {

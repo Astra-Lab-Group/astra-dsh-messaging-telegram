@@ -12,7 +12,7 @@ import {
   FileCursorStore,
   hostPort,
   type HostLike,
-} from 'astra-dsh-messaging-core'
+} from '@astra-lab-group/astra-dsh-messaging-core'
 import { TelegramAdapter } from './telegram.js'
 import { runTelegramLoop } from './index.js'
 
