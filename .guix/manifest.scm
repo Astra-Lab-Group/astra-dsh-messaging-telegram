@@ -8,7 +8,7 @@
 (packages->manifest
  (list (@ (gnu packages bash) bash)
 
-        (@ (my-pkgs pnpm) pnpm-11)
+        (@ (astra packages pnpm) pnpm-11.28)
         (@ (gnu packages base) coreutils)
        (@ (gnu packages node) node-lts)
        (@ (gnu packages nss) nss-certs))
