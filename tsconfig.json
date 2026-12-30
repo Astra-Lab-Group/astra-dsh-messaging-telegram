@@ -10,7 +10,8 @@
     "exactOptionalPropertyTypes": true,
     "skipLibCheck": true,
     "declaration": true,
-    "outDir": "lib",
+    "declarationMap": true,
+    "outDir": "lib/types",
     "rootDir": "src",
     "types": [
       "node"
