@@ -5,7 +5,7 @@ import { mkdtempSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterEach, describe, expect, it } from 'vitest'
-import { hostPort } from 'astra-dsh-messaging-core'
+import { hostPort } from '@astra-lab-group/astra-dsh-messaging-core'
 import { apply, type ContextLike, type HostLike } from '../src/plugin.js'
 
 let running: Server | undefined

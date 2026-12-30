@@ -1,35 +1,52 @@
 {
   "name": "@astra-lab-group/astra-dsh-messaging-telegram",
-  "version": "0.1.0",
+  "version": "0.1.0-alpha.1",
   "type": "module",
-  "main": "lib/index.js",
-  "types": "lib/index.d.ts",
-  "license": "AGPL-3.0-or-later",
-  "private": true,
-  "scripts": {
-    "typecheck": "tsc -p tsconfig.json --noEmit",
-    "build": "tsc -p tsconfig.json",
-    "test": "vitest run"
-  },
-  "dependencies": {
-    "@astra-lab-group/astra-dsh-messaging-core": "^0.2.2-rc.3"
-  },
-  "devDependencies": {
-    "@types/node": "^24.0.0",
-    "typescript": "~5.9.0",
-    "vitest": "^3.0.0"
-  },
+  "main": "lib/types/index.js",
+  "types": "lib/types/index.d.ts",
   "exports": {
     ".": {
-      "types": "./lib/index.d.ts",
-      "default": "./lib/index.js"
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/types/index.js"
     },
     "./plugin": {
-      "types": "./lib/plugin.d.ts",
-      "default": "./lib/plugin.js"
-    }
+      "types": "./lib/types/plugin.d.ts",
+      "default": "./lib/types/plugin.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "src"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "packageManager": "pnpm@11.28.5",
+  "description": "The Telegram adapter for Astra Harness messaging: Bot API over HTTP long polling.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@astra-lab-group/astra-dsh-messaging-core": "^0.1.0-alpha.2"
   },
   "publishConfig": {
     "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Astra-Lab-Group/astra-dsh-messaging-telegram.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Astra-Lab-Group/astra-dsh-messaging-telegram/issues"
+  },
+  "homepage": "https://github.com/Astra-Lab-Group/astra-dsh-messaging-telegram#readme",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
   }
 }
